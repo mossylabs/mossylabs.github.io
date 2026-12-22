@@ -21,14 +21,29 @@
   <main class="wrap">
     <article class="doc">
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective date: December 22, 2026</p>
+      <p class="meta">Effective date: December 23, 2026</p>
 
-      <p>This Privacy Policy explains how Mossy Labs ("we", "us") handles information in the mobile applications we publish, including <strong>AC &amp; Fan Remote Control</strong> and <strong>Cue Studio: Video Teleprompter</strong> (the "Apps"). If you have questions, contact us at <a href="mailto:support.lumalabs@gmail.com">support.lumalabs@gmail.com</a>.</p>
+      <p>This Privacy Policy explains how Mossy Labs ("we", "us") handles information in the mobile applications we publish (the "Apps"). If you have questions, contact us at <a href="mailto:support.lumalabs@gmail.com">support.lumalabs@gmail.com</a>.</p>
+
+      <p>It covers all Mossy Labs apps. Select an app to see what is specific to it:</p>
+      <ul>
+        <li><a href="#ac-fan">AC Remote Control &amp; Fan Remote</a></li>
+        <li><a href="#universal">Universal TV Remote: IR &amp; WiFi</a></li>
+        <li><a href="#projector">Projector Remote Control: Beam</a></li>
+        <li><a href="#lg-tv">Remote for LG TV: webOS Remote</a></li>
+        <li><a href="#tv-box">TV Box Remote: Android Box</a></li>
+        <li><a href="#soundbar">Soundbar Remote Control - IR</a></li>
+        <li><a href="#led">LED Remote: LED Strip Control</a></li>
+        <li><a href="#mossy">Mossy Wallpaper &amp; Collage</a></li>
+        <li><a href="#mossy-stamp">Mossy Stamp: Photo Stamp Maker</a></li>
+        <li><a href="#cue-studio">Cue Studio: Video Teleprompter</a></li>
+      </ul>
 
       <h2>1. Information we collect</h2>
-      <p>Our Apps do not require an account. We do not ask for your name, email address, phone number, contacts or photos, and we never ask for your precise location.</p>
-      <p>Settings you create in an App, such as the remotes you add, device names, scenes, schedules, timers, Wi-Fi hub addresses, energy-use estimates and preferences, are stored only on your device. We do not upload them to our own servers.</p>
-      <p>Content you create in Cue Studio, such as scripts, recordings, captions and rehearsal results, is also stored on your device and is not uploaded to our servers. See <a href="#cue-studio">Cue Studio</a> below.</p>
+      <p>Our Apps do not require an account. We do not ask for your name, email address, phone number or contacts, and we do not run servers that receive your photos, videos, audio or settings.</p>
+      <p>Settings you create in an App, such as the remotes and devices you add, device names, network addresses, pairing keys, scenes, schedules, timers and preferences, are stored on your device.</p>
+      <p>Content you create or choose in an App, such as photos, wallpapers, collages, stamps, notes, scripts, recordings and captions, is processed and stored on your device. It leaves your device only when you share, export or back it up yourself, or in the cases described in this policy.</p>
+      <p>If backup is turned on in your Android settings, Android may include some of an App's data in your own Google account backup or copy it to your new phone. That backup is managed by Google and we have no access to it.</p>
       <p>Our Apps include third-party services that automatically collect some information so that ads can be shown and so that we can understand how the Apps perform:</p>
       <table>
         <thead><tr><th>Data</th><th>Collected by</th><th>Purpose</th></tr></thead>
@@ -36,7 +51,8 @@
           <tr><td>Advertising ID and other device identifiers</td><td>Google AdMob, Google Firebase</td><td>Advertising, analytics, fraud prevention</td></tr>
           <tr><td>Approximate location (derived from IP address)</td><td>Google AdMob, Google Firebase</td><td>Advertising, analytics</td></tr>
           <tr><td>App interactions (screens viewed, features used)</td><td>Google Firebase Analytics, Google AdMob</td><td>Analytics, advertising</td></tr>
-          <tr><td>Crash logs and diagnostics</td><td>Google Firebase</td><td>Fixing bugs and improving stability</td></tr>
+          <tr><td>Crash logs and diagnostics</td><td>Google Firebase Crashlytics, Google AdMob</td><td>Fixing bugs and improving stability</td></tr>
+          <tr><td>App installation identifier</td><td>Google Firebase (including Remote Config)</td><td>Delivering App settings, analytics, stability</td></tr>
           <tr><td>Device information (model, OS version, language)</td><td>Google AdMob, Google Firebase</td><td>Analytics, ad delivery</td></tr>
         </tbody>
       </table>
@@ -44,23 +60,101 @@
       <table>
         <thead><tr><th>Data</th><th>Sent to</th><th>Purpose</th></tr></thead>
         <tbody>
-          <tr><td>Approximate location (rounded coordinates) or the city name you search for, optional</td><td>Open-Meteo (open-meteo.com)</td><td>Weather-based comfort suggestions. Only sent when you choose "Use my location" or search for a city. The place you pick is saved on your device.</td></tr>
-          <tr><td>Purchase history and an anonymous app user ID</td><td>Google Play, RevenueCat</td><td>Processing in-app purchases, unlocking Pro and restoring purchases</td></tr>
+          <tr><td>Approximate location (rounded coordinates) or the city name you search for, optional (AC Remote Control &amp; Fan Remote)</td><td>Open-Meteo (open-meteo.com)</td><td>Weather-based comfort suggestions. Only sent when you choose "Use my location" or search for a city. The place you pick is saved on your device.</td></tr>
+          <tr><td>Approximate location, optional (Mossy Stamp)</td><td>The geocoding service on your device (on most Android phones, provided by Google)</td><td>Turning your location into a city and country name for a stamp</td></tr>
+          <tr><td>IP address and the map area you view (Mossy Stamp)</td><td>OpenStreetMap</td><td>Loading map images when you open the map</td></tr>
+          <tr><td>Your voice, when you use voice typing or dictation (TV Box Remote, Cue Studio)</td><td>The speech recognition service on your device (on most Android phones, provided by Google)</td><td>Turning speech into text</td></tr>
+          <tr><td>Device and app information and performance data, not your photos (Mossy Wallpaper &amp; Collage, Mossy Stamp)</td><td>Google ML Kit</td><td>Diagnostics and usage measurement for the on-device image features</td></tr>
+          <tr><td>Purchase history and an anonymous app user ID</td><td>Google Play and, in most Apps, RevenueCat</td><td>Processing in-app purchases, unlocking paid features and restoring purchases</td></tr>
         </tbody>
       </table>
 
       <h2>2. Device permissions</h2>
+      <p>Each App asks only for the permissions its own features need. You can refuse or withdraw optional permissions in your Android settings; the feature that needs them will then not work.</p>
       <ul>
-        <li><strong>Infrared transmitter</strong>: used to send remote-control signals to your appliances. No data is collected through it.</li>
-        <li><strong>Internet and network state</strong>: used to load ads and send analytics and crash reports.</li>
-        <li><strong>Advertising ID</strong>: used by Google AdMob and Firebase as described above.</li>
-        <li><strong>Wi-Fi and local network</strong>: used to find and control a Broadlink IR hub on your own network. These commands stay on your local network.</li>
-        <li><strong>Approximate location</strong> (optional): used only to look up today's weather. You can search for a city instead.</li>
-        <li><strong>Alarms and reminders</strong>, <strong>run at startup</strong>: used so that timers, sleep mode and scheduled scenes run on time, including after the phone restarts.</li>
-        <li><strong>Camera</strong> and <strong>microphone</strong> (Cue Studio): used to record your videos, and for the voice features described below.</li>
+        <li><strong>Infrared transmitter</strong> (remote control Apps): used to send remote-control signals to your devices. No data is collected through it.</li>
+        <li><strong>Internet and network state</strong> (all Apps): used to load ads, send analytics and crash reports, and for the online features described in this policy.</li>
+        <li><strong>Advertising ID</strong> (all Apps): used by Google AdMob and Firebase as described above.</li>
+        <li><strong>Wi-Fi and local network</strong> (remote control Apps): used to find and control TVs, boxes, projectors, soundbars, lights and infrared hubs on your own network. Commands go directly from your phone to the device.</li>
+        <li><strong>Bluetooth</strong> (LED Remote): used to find and control Bluetooth lights near you.</li>
+        <li><strong>Location</strong>: approximate location is optional in AC Remote Control &amp; Fan Remote (weather) and Mossy Stamp (place name). LED Remote asks for location only on Android 11 and older, where Android requires it to search for Bluetooth devices.</li>
+        <li><strong>Camera</strong> (LED Remote, Mossy Wallpaper &amp; Collage, Mossy Stamp, Cue Studio): used only for the camera features described below.</li>
+        <li><strong>Microphone</strong> (LED Remote, Cue Studio): used only for music sync, and for recording and voice features.</li>
+        <li><strong>Screen and audio capture</strong> (LED Remote, optional): used only for screen sync and music sync, after you accept Android's own prompt.</li>
         <li><strong>Display over other apps</strong> (Cue Studio, optional): used only to show the floating script after you start it.</li>
-        <li><strong>Notifications</strong> (Cue Studio, optional): used for the floating script controls and for practice reminders you turn on.</li>
-        <li><strong>Storage</strong> (Cue Studio, Android 9 and older): used only to save finished videos to your gallery.</li>
+        <li><strong>Notifications</strong> (optional): used for reminders and for controls shown while a feature is running.</li>
+        <li><strong>Foreground services</strong> (some Apps): keep a feature you started, such as a device connection, light sync or floating script, running with a visible notification.</li>
+        <li><strong>Alarms</strong> and <strong>run at startup</strong> (some Apps): used so that timers, schedules and reminders run on time, including after the phone restarts.</li>
+        <li><strong>Set wallpaper</strong> (Mossy Wallpaper &amp; Collage): used to apply the wallpaper you choose.</li>
+        <li><strong>Vibration</strong> (some Apps): used for touch feedback.</li>
+        <li><strong>Storage</strong> (Mossy Wallpaper &amp; Collage and Cue Studio, Android 9 and older): used only to save finished pictures and videos to your gallery.</li>
+      </ul>
+
+      <h2>3. Details for each App</h2>
+
+      <h3 id="ac-fan">AC Remote Control &amp; Fan Remote</h3>
+      <ul>
+        <li><strong>Your remotes</strong>: saved remotes, scenes, timers and energy-use estimates stay on your device.</li>
+        <li><strong>Weather</strong>: optional. Your approximate location or the city you search for is sent to Open-Meteo to look up the weather.</li>
+        <li><strong>Infrared hub</strong>: if you add a Broadlink hub, the App controls it over your local network.</li>
+      </ul>
+
+      <h3 id="universal">Universal TV Remote: IR &amp; WiFi</h3>
+      <ul>
+        <li><strong>Your devices</strong>: saved remotes, device addresses and pairing details stay on your device.</li>
+        <li><strong>Wi-Fi control</strong>: the App searches your local network for supported devices and sends commands directly to them.</li>
+      </ul>
+
+      <h3 id="projector">Projector Remote Control: Beam</h3>
+      <ul>
+        <li><strong>Your projectors</strong>: saved projectors, scenes and hubs stay on your device and can be part of your own Android backup.</li>
+        <li><strong>Network control</strong>: commands to a network projector or a Broadlink hub stay on your local network.</li>
+      </ul>
+
+      <h3 id="lg-tv">Remote for LG TV: webOS Remote</h3>
+      <ul>
+        <li><strong>Your TV</strong>: TV names, network addresses and pairing keys stay on your device and are left out of Android backup.</li>
+        <li><strong>Wi-Fi control</strong>: commands and text you type are sent directly to your TV over your local network.</li>
+      </ul>
+
+      <h3 id="tv-box">TV Box Remote: Android Box</h3>
+      <ul>
+        <li><strong>Your devices</strong>: saved boxes and pairing details stay on your device.</li>
+        <li><strong>Wi-Fi control</strong>: commands, text you type and any app file you choose to install are sent directly to your box over your local network.</li>
+        <li><strong>Voice typing</strong>: opens the speech recognition service on your phone. The App receives only the resulting text, not your audio.</li>
+      </ul>
+
+      <h3 id="soundbar">Soundbar Remote Control - IR</h3>
+      <ul>
+        <li><strong>Your soundbars</strong>: saved devices and settings stay on your device.</li>
+        <li><strong>Wi-Fi control</strong>: for supported models, the App finds the soundbar on your local network and sends commands directly to it.</li>
+      </ul>
+
+      <h3 id="led">LED Remote: LED Strip Control</h3>
+      <ul>
+        <li><strong>Camera</strong>: used to scan QR codes and to read colors for your lights. Camera images are processed on your device as they arrive and are not saved or sent to us.</li>
+        <li><strong>Music sync</strong>: the microphone, or the audio playing on your phone if you choose that option, is analyzed on your device to set color and brightness. Sound is not recorded, saved or sent to us.</li>
+        <li><strong>Screen sync</strong>: screen images are used on your device to pick light colors while sync is running. They are not saved or sent to us. A notification lets you stop it at any time.</li>
+        <li><strong>Photos</strong>: a photo you pick is used on your device to choose colors or to read a backup code.</li>
+        <li><strong>Location</strong>: requested only on Android 11 and older, because Android requires it to search for Bluetooth devices. The App does not use it to work out where you are.</li>
+      </ul>
+
+      <h3 id="mossy">Mossy Wallpaper &amp; Collage</h3>
+      <ul>
+        <li><strong>Photos and videos</strong>: the App opens only the pictures and videos you pick or take. Editing takes place on your device and they are not uploaded to us.</li>
+        <li><strong>Camera</strong>: used for the photo booth and to scan Mossy share codes.</li>
+        <li><strong>Face detection</strong>: the photo booth finds the position of faces on your device so it can place stickers. It does not identify people, and face data is not saved or sent to us.</li>
+        <li><strong>Background removal</strong>: subjects are separated from the background on your device with Google ML Kit.</li>
+        <li><strong>Reminders</strong>: optional notifications scheduled on your device.</li>
+      </ul>
+
+      <h3 id="mossy-stamp">Mossy Stamp: Photo Stamp Maker</h3>
+      <ul>
+        <li><strong>Photos and camera</strong>: the App uses only the pictures and videos you pick or take. Stamps are made on your device and are not uploaded to us. The camera does not record sound.</li>
+        <li><strong>Place on a stamp</strong>: optional. Your approximate location is turned into a city and country name and saved with the stamp on your device. You can turn this off in the App's settings.</li>
+        <li><strong>Map</strong>: map images are loaded from OpenStreetMap, which receives your IP address and the map area you view.</li>
+        <li><strong>Letters and backups</strong>: a letter you send to a friend contains the stamps, captions and notes you put in it and, if saved, their place, including approximate coordinates. A backup file you export contains your stamps. You choose where these files go.</li>
+        <li><strong>Reminders</strong>: optional notifications scheduled on your device.</li>
       </ul>
 
       <h3 id="cue-studio">Cue Studio: Video Teleprompter</h3>
@@ -72,38 +166,41 @@
         <li><strong>Local network remote</strong> (optional): if you turn it on, another device on the same Wi-Fi network can control the prompter through a page served by your phone. This connection stays on your local network and does not pass through our servers.</li>
       </ul>
 
-      <h2>3. How information is used and shared</h2>
+      <h2>4. How information is used and shared</h2>
       <p>We use the information above to show ads, measure how the Apps are used, fix crashes and improve features. We do not sell personal information.</p>
       <p>Information is shared with, and processed by, the third-party services listed below under their own privacy policies:</p>
       <ul>
         <li>Google AdMob: <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/ads" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
-        <li>Google Firebase (Analytics, Crashlytics): <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a></li>
+        <li>Google Firebase (Analytics, Crashlytics, Remote Config): <a href="https://firebase.google.com/support/privacy" rel="noopener">firebase.google.com/support/privacy</a></li>
         <li>Google Play (purchases): <a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></li>
+        <li>Google ML Kit (on-device image features): <a href="https://developers.google.com/ml-kit/terms" rel="noopener">developers.google.com/ml-kit/terms</a></li>
         <li>RevenueCat (purchase management): <a href="https://www.revenuecat.com/privacy" rel="noopener">revenuecat.com/privacy</a></li>
         <li>Open-Meteo (weather): <a href="https://open-meteo.com/en/terms" rel="noopener">open-meteo.com/en/terms</a></li>
+        <li>OpenStreetMap (maps in Mossy Stamp): <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener">osmfoundation.org/wiki/Privacy_Policy</a></li>
       </ul>
+      <p>Some Apps contain links to other websites, stores or apps. Those services have their own privacy policies.</p>
       <p>We may also disclose information if required by law.</p>
 
-      <h2>4. Advertising and your choices</h2>
+      <h2>5. Advertising and your choices</h2>
       <ul>
         <li>You can reset your advertising ID or opt out of personalized ads in your Android settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on your device).</li>
-        <li>Where required by law (for example in the EEA, the UK and Switzerland), the App asks for your consent before personalized ads are shown. You can change your choice from the App's settings at any time.</li>
+        <li>Where required by law (for example in the EEA, the UK and Switzerland), the App asks for your consent before personalized ads are shown. To change your choice later, use the ad privacy option in the App's settings where it is available, or clear the App's data so that it asks again (this also deletes what you saved in the App).</li>
         <li>If you opt out, you may still see ads, but they will be less relevant to you.</li>
       </ul>
 
-      <h2>5. Data retention and deletion</h2>
-      <p>Data stored on your device is deleted when you clear the App's data or uninstall it. Data collected by Google services is kept according to their retention settings (Firebase Analytics data is retained for up to 14 months). To request deletion of data associated with your device, email us at <a href="mailto:support.lumalabs@gmail.com">support.lumalabs@gmail.com</a> and we will help where we can.</p>
+      <h2>6. Data retention and deletion</h2>
+      <p>Data stored on your device is deleted when you clear the App's data or uninstall it. Files you saved to your gallery, shared or exported, and any Android backup in your Google account, stay until you delete them. Data collected by Google services is kept according to their retention settings (Firebase Analytics data is retained for up to 14 months). To request deletion of data associated with your device, email us at <a href="mailto:support.lumalabs@gmail.com">support.lumalabs@gmail.com</a> and we will help where we can.</p>
 
-      <h2>6. Security</h2>
-      <p>Data sent by the third-party services in our Apps is encrypted in transit using HTTPS.</p>
+      <h2>7. Security</h2>
+      <p>Data sent by the third-party services in our Apps is encrypted in transit using HTTPS. Commands sent to devices on your own network use the method each device supports, which may not be encrypted.</p>
 
-      <h2>7. Children</h2>
+      <h2>8. Children</h2>
       <p>Our Apps are not directed to children under 13 and we do not knowingly collect personal information from children. If you believe a child has provided information through one of our Apps, contact us and we will delete it.</p>
 
-      <h2>8. Changes to this policy</h2>
+      <h2>9. Changes to this policy</h2>
       <p>We may update this Privacy Policy from time to time. Changes take effect when posted on this page, and the effective date above will be updated.</p>
 
-      <h2>9. Contact</h2>
+      <h2>10. Contact</h2>
       <p>Mossy Labs<br>Email: <a href="mailto:support.lumalabs@gmail.com">support.lumalabs@gmail.com</a></p>
     </article>
   </main>
